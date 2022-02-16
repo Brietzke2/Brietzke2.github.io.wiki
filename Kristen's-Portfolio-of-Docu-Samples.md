@@ -13,6 +13,18 @@ Here is my documentation
 
 Contact me at [brietzke15@gmail.com](mailto:brietzke15@gmail.com)
 
+Youtube Video
+
+<div align="left">
+
+      <a href=" link to my video ">
+
+         <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
+
+      </a>
+
+</div>
+
 
 
 
