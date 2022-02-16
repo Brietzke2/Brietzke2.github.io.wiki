@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Title](#title-of-my-document)
-2. [My Second Topic Title](#title-of-my-document)
+2. [My Subtitle](#title-of-my-document)
 
 # Title
 ## Sub-title
